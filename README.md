@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/tanstack). This repository is archived: open issues and pull requests there.
+
 # @mirafive/tanstack
 
 MIRA FIVE for TanStack Start and TanStack Router: consent-aware analytics in the browser, and
